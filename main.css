@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 28px 0;
+    align-items: center;
+}
+
+header {
+    padding: 0 72px;
+}
+
+.logo_wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo_wrapper>h2 {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    color: black;
+}
+
+
+.menu_list {
+    display: flex;
+    align-items: center;
+    gap: 44px;
+}
+
+.list_item {
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: black;
+}
+
+
+.list_item:focus {
+    font-weight: 700;
+}
+
+.call_wrapper {
+    display: flex;
+    gap: 12px;
+}
+
+
+.call_icon {
+    width: 40px;
+    height: 40px;
+    background-color: #5937E0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.text_wrapper>p {
+    font-family: Work Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+}
+
+.text_wrapper>h3 {
+    font-family: Work Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    letter-spacing: 0%;
+}
+
+
+.showcase {
+    width: 100%;
+    height: 660px;
+    background-image: url('./assets/imgs/Hero.png');
+    background-repeat: no-repeat;
+
+    background-size: cover;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 50px;
+    padding: 0 72px;
+}
+
+.showcase_right{
+    width: 416px;
+    height: 503px;
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+
+}
